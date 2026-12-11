@@ -32,8 +32,8 @@
             "CALIBRAW_REQUIRE_LENSFUN": "1",
             "CALIBRAW_BUNDLED_ONNX_RUNTIME": "/app/lib/libonnxruntime.so",
             "CALIBRAW_BUNDLED_ONNX_RUNTIME_VERSION": "1.30.0",
-            "CALIBRAW_SOURCE_REVISION": "9d137f6726556f5e2b72d87277b677389d15f912",
-            "SOURCE_DATE_EPOCH": "1795105667"
+            "CALIBRAW_SOURCE_REVISION": "708705c8800a2a58d6f18c7c84b55f1c04eeaff5",
+            "SOURCE_DATE_EPOCH": "1796949096"
         }
     },
     "modules": [
@@ -113,7 +113,7 @@
                 {
                     "type": "git",
                     "url": "https://github.com/Duecki1/CalibRaw.git",
-                    "commit": "9d137f6726556f5e2b72d87277b677389d15f912"
+                    "commit": "708705c8800a2a58d6f18c7c84b55f1c04eeaff5"
                 },
                 "cargo-sources.json"
             ]
